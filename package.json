@@ -1,0 +1,23 @@
+{
+  "name": "astral-catalog",
+  "version": "1.0.0",
+  "description": "A CLI celestial object catalog",
+  "main": "dist/index.js",
+  "bin": {
+    "astral-catalog": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["cli", "astral", "catalog", "celestial"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
